@@ -1,7 +1,7 @@
 import getShadowClass from "./getShadowClass";
 
 // Reusable Project Card Component
-const ProjectCard = ({ title, description, image, darkMode }) => (
+const ProjectCard = ({ title, description, image, darkMode, github }) => (
     <div className={` project ${getShadowClass(darkMode)}`}>
 
         <div className="relative group">
@@ -14,7 +14,14 @@ const ProjectCard = ({ title, description, image, darkMode }) => (
 
         {/* Content */}
         <div className="relative">
-            <h3 className="text-xl font-semibold">{title}</h3>
+            <a
+                href={github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xl font-semibold text-sky-500 hover:text-sky-600 transition-colors"
+            >
+                {title}
+            </a>
             <p className="mt-2">{description}</p>
         </div>
     </div>
@@ -31,16 +38,21 @@ const Project = ({ darkMode, setDarkMode }) => (
                     title: "Weather App",
                     description:
                         "A simple weather app using Java, REST API, and weather APIs.",
-                    image: "../assets/img.jpg",
+                    image: "/assets/weather-app.jpg",
+                    github: "https://github.com/yourusername/weather-app",
                 },
                 {
-                    title: "Music Recommendation App",
-                    description: "Built with MERN stack using the TMDB API.",
+                    title: "Connect Me",
+                    description: "The Social Media Platform where people can only upload their real time photo from both front and back camera.",
+                    image: "/assets/music-app.jpg",
+                    github: "https://github.com/Jatin-Lakhorkar/ConnectMe",
                 },
                 {
                     title: "Calculator",
                     description:
                         "A simple Calculator app built using HTML, CSS, and JS.",
+                    image: "/assets/calculator.jpg",
+                    github: "https://github.com/yourusername/calculator",
                 },
             ].map((project) => (
                 <ProjectCard key={project.title} {...project} darkMode={darkMode} />
