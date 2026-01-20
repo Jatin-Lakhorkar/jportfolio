@@ -39,7 +39,7 @@ const Project = ({ darkMode, setDarkMode }) => (
                     description:
                         "A simple weather app using Java, REST API, and weather APIs.",
                     image: "/assets/weather-app.jpg",
-                    github: "https://github.com/yourusername/weather-app",
+                    github: "https://github.com/Jatin-Lakhorkar/weather_app",
                 },
                 {
                     title: "Connect Me",
@@ -52,7 +52,7 @@ const Project = ({ darkMode, setDarkMode }) => (
                     description:
                         "A simple Calculator app built using HTML, CSS, and JS.",
                     image: "/assets/calculator.jpg",
-                    github: "https://github.com/yourusername/calculator",
+                    github: "https://github.com/Jatin-Lakhorkar/calculator",
                 },
             ].map((project) => (
                 <ProjectCard key={project.title} {...project} darkMode={darkMode} />
