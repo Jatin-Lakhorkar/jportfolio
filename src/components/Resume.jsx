@@ -14,6 +14,13 @@ function Resume() {
 
     useEffect(() => {
         setWidth(window.innerWidth);
+
+        const handleResize = () => {
+            setWidth(window.innerWidth);
+        };
+
+        window.addEventListener("resize", handleResize);
+        return () => window.removeEventListener("resize", handleResize);
     }, []);
 
     return (
@@ -35,12 +42,18 @@ function Resume() {
             </div>
 
             {/* PDF Viewer with Rounded & 3D Shadow */}
-            <div className="flex justify-center">
-                <div className="rounded-xl shadow-2xl p-2 bg-white">
+            <div className="flex justify-center px-2 sm:px-4 md:px-6">
+                <div className="rounded-xl shadow-2xl p-2 bg-white w-full sm:w-11/12 md:w-5/6 lg:w-3/4 max-w-4xl">
                     <Document file="/JatinLakhorkar.pdf">
                         <Page
                             pageNumber={1}
-                            scale={width > 786 ? 1.3 : 0.6}
+                            scale={
+                                width < 640 ? 0.5 :
+                                    width < 768 ? 0.7 :
+                                        width < 1024 ? 0.9 :
+                                            width < 1280 ? 1.1 :
+                                                1.3
+                            }
                         />
                     </Document>
                 </div>
