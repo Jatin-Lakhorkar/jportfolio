@@ -9,6 +9,7 @@ const Home = ({ darkMode }) => {
             <About darkMode={darkMode} />
             <Projects darkMode={darkMode} />
             <Resume darkMode={darkMode} />
+
         </>
     );
 };

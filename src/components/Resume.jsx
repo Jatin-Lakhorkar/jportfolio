@@ -31,20 +31,20 @@ function Resume() {
 
             <div className="flex justify-center mt-6 mb-6">
                 <a
-                    href="/JatinLakhorkar.pdf"
+                    href="/assets/JatinLakhorkar.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-blue-600 text-white px-6 py-3 rounded flex items-center gap-2 shadow-md hover:bg-blue-700"
                 >
                     <AiOutlineDownload className="text-xl" />
-                    Download CV
+                    Download
                 </a>
             </div>
 
             {/* PDF Viewer with Rounded & 3D Shadow */}
             <div className="flex justify-center px-2 sm:px-4 md:px-6">
                 <div className="rounded-xl shadow-2xl p-2 bg-white w-full sm:w-11/12 md:w-5/6 lg:w-3/4 max-w-4xl">
-                    <Document file="/JatinLakhorkar.pdf">
+                    <Document file="/assets/JatinLakhorkar.pdf">
                         <Page
                             pageNumber={1}
                             scale={
@@ -61,13 +61,13 @@ function Resume() {
 
             <div className="flex justify-center mt-6 mb-6">
                 <a
-                    href="/JatinLakhorkar.pdf"
+                    href="/assets/JatinLakhorkar.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-blue-600 text-white px-6 py-3 rounded flex items-center gap-2 shadow-md hover:bg-blue-700"
                 >
                     <AiOutlineDownload className="text-xl" />
-                    Download CV
+                    Download
                 </a>
             </div>
         </section>

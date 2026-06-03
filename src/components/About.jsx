@@ -25,7 +25,7 @@ const About = ({ darkMode, setDarkMode }) => (
 
             <div className="md:w-1/2 flex justify-center ">
                 <img
-                    src="hello.svg"
+                    src="/assets/hello.svg"
                     alt="hello"
                     className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto drop-shadow-lg"
                 />
